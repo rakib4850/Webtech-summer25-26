@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:white;
+    padding:50px;
+    line-height:1.5;
+}
+.container{
+    max-width:500px;
+    margin:auto;
+    border:1px solid rgb(31, 5, 124);
+    padding:30px;
+    border-radius:8px;
+    background-color:rgb(175, 234, 180);
+}
+h1{
+    color:rgb(0, 128, 19);
+    text-align:center;
+    margin-bottom:25px;
+}
+form{
+    display:flex;
+}
+fieldset{
+    width:100%;
+    padding:15px;
+    border-radius:8px;
+    background-color:lightgray;
+}
+legend{
+    color:navy;
+    font-weight:bold;
+}
+td{
+    padding:8px;
+}
+label{
+
+    font-size:18px;
+}
+input[type="text"],
+input[type="password"]{
+
+    width:100%;
+    padding:8px;
+    border:1px solid gray;
+    border-radius:5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+input[type="submit"]{
+    width:120px;
+    padding:10px;
+    background-color:royalblue;
+    color:white;
+    border:1px solid black;
+    cursor:pointer;
+    font-size:16px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+input[type="submit"]:hover{
+    background-color:navy;
+}
+#UsernameError,
+#PasswordError{
+    color:red;
+    font-size:14px;
+
+}
+#Result{
+    text-align:center;
+    color:red;
+}

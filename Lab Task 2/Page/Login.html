@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+    <title>Login</title>
+    <link rel="stylesheet" href="../Design/design.css">
+    <script src="../JavaScript/Script.js"></script>
+    </head>
+<body>
+    <div class="container">
+        <h1>User Login</h1>
+        <form onsubmit="return collect_data()">
+            <fieldset>
+                <legend>Login Information</legend>
+
+                <table>
+                    <tr>
+                        <td>
+                            <label>Username:</label>
+                        </td>
+                        <td>
+                            <input type="text" id="username" name="username">
+                        </td>
+                        <td>
+                            <p id="UsernameError"></p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <label>Password:</label>
+                        </td>
+                        <td>
+                            <input type="password" id="password" name="password">
+                        </td>
+                        <td>
+                            <p id="PasswordError"></p>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="3" style="text-align: center;">
+                            <input type="submit" value="Login">
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+        <br>
+        <h3 id="Result"></h3>
+    </div>
+</body>
+</html>
